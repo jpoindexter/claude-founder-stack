@@ -44,3 +44,9 @@ Claude Code (any subscription), Claude Max, API
 ---
 
 Built by theft.studio
+
+## A task to try
+
+Review a small release diff and identify the first user action likely to expose a regression.
+
+Open [code-review.md](code-review.md).
